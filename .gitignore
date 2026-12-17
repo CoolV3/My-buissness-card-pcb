@@ -1,0 +1,14 @@
+# KiCad-Backups und automatisch gespeicherte Dateien
+*-backups/
+_autosave-*
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+
+# Lokale Einstellungen und Sperrdateien
+*.kicad_prl
+*.lck
+
+# Temporäre Dateien
+*.tmp
